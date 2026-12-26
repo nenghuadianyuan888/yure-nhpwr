@@ -1,0 +1,63 @@
+name: daily-news
+
+on:
+  schedule:
+    # 每天 22:30 UTC = 次日 06:30 Asia/Shanghai
+    - cron: '30 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Shanghai
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate 10 news and rebuild site
+        run: |
+          cd _src
+          python3 daily_news.py --count 10
+          python3 build.py
+
+      - name: Sync build output to Pages root
+        run: |
+          rsync -a --delete \
+            --exclude '.git' \
+            --exclude '.github' \
+            --exclude '_src' \
+            --exclude '.gitignore' \
+            --exclude 'CNAME' \
+            --exclude '.nojekyll' \
+            _src/site/ ./
+
+      - name: Commit and push
+        run: |
+          git config user.name "nenghua-bot"
+          git config user.email "18766446695@163.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no content change today"
+            exit 0
+          fi
+          git commit -m "news(daily): $(date +%F) +10 articles (zh/en)"
+          git push
+
+      - name: IndexNow push new URLs
+        run: |
+          python3 _src/indexnow.py
+        continue-on-error: true
