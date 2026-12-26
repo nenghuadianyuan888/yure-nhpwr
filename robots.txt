@@ -1,0 +1,36 @@
+# 热力管道电预热设备 · 济南能华机电设备有限公司
+User-agent: *
+Allow: /
+Disallow: /_src/
+
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: Baiduspider
+Allow: /
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://yure.nhpwr.com/sitemap.xml
+Sitemap: https://yure.nhpwr.com/sitemap-zh.xml
+Sitemap: https://yure.nhpwr.com/sitemap-en.xml
+
+# AI / GEO entry points
+# https://yure.nhpwr.com/llms.txt
+# https://yure.nhpwr.com/llms-full.txt
+# https://yure.nhpwr.com/ai-index.json

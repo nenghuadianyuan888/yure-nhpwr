@@ -1,0 +1,4 @@
+Contact: mailto:18766446695@163.com
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: zh, en
+Canonical: https://yure.nhpwr.com/.well-known/security.txt

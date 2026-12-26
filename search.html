@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="robots" content="noindex"><title>站内搜索</title>
+<link rel="stylesheet" href="/assets/css/site.css"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body><div class="wrap" style="padding:60px 0"><h1>站内搜索</h1>
+<p class="note">请输入关键词（型号 / 管径 / 关键词），结果来自全站内容索引。</p>
+<input id="q" style="width:100%;padding:12px;border:1px solid #e3e8ee;border-radius:10px;font-size:16px" placeholder="如 DN1200 供热管网">
+<div id="out" style="margin-top:20px"></div></div>
+<script>
+fetch('/index.json').then(r=>r.json()).then(d=>{
+const all=[...d.products,...d.cases,...d.articles];
+const q=document.getElementById('q'),out=document.getElementById('out');
+const run=()=>{const k=(q.value||'').trim().toLowerCase();if(!k){out.innerHTML='';return}
+const hit=all.filter(x=>(x.title||'').toLowerCase().includes(k)).slice(0,40);
+out.innerHTML=hit.map(x=>`<p><a href="${x.url}" style="color:#ff5a1f">${x.title}</a></p>`).join('')||'<p class="note">没有匹配结果</p>'};
+q.addEventListener('input',run);run();});
+</script></body></html>

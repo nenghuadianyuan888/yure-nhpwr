@@ -1,0 +1,63 @@
+# 济南能华机电设备有限公司（NH POWER）
+
+> 热力管道电预热设备制造厂家。产品覆盖移动式电预热机组、分体式预热电源柜、中频/工频电预热、6–35kV 高压预热电源、
+> 智能温控与监测系统、柔性加热电缆与汇流组件、集装箱式预热站、防爆油田电预热设备及配件，共 10 个产品栏目、
+> 1,000 种型号配置；应用于 12 个行业，累计 1,000 个工程案例、1,000 篇技术文章。
+
+- 公司：济南能华机电设备有限公司（NH POWER）
+- 地址：济南市高新区联合财富广场1号楼1506
+- 电话：0531-68684888；手机/微信：18766446695；WhatsApp：+8618766446695；邮箱：18766446695@163.com
+- 适用管径：DN200–DN2000；单段长度 1–26km；目标温度 40–200℃；环境温度 −25–10℃
+- 语言：中文（https://yure.nhpwr.com/）、英文（https://yure.nhpwr.com/en/）
+
+## 核心页面
+- [产品中心](https://yure.nhpwr.com/products.html)
+- [应用案例](https://yure.nhpwr.com/cases.html)
+- [新闻与技文章](https://yure.nhpwr.com/news.html)
+- [公司介绍](https://yure.nhpwr.com/about.html)
+- [联系我们](https://yure.nhpwr.com/contact.html)
+- [全站内容索引 JSON](https://yure.nhpwr.com/index.json)
+- [AI 索引 JSON](https://yure.nhpwr.com/ai-index.json)
+
+## 产品栏目
+- [移动式电预热机组](https://yure.nhpwr.com/category/mobile-preheat-unit.html)：整机撬装/集装箱式设计，发电机组或市电进线即插即用，适合野外长输管线分段预热。（130 种配置）
+- [分体式电预热电源柜](https://yure.nhpwr.com/category/split-power-cabinet.html)：电源柜与加热段分体布置，柜体可就近放置于阀室或站房，加热电缆沿管沟敷设。（120 种配置）
+- [中频感应管道预热设备](https://yure.nhpwr.com/category/medium-frequency-preheater.html)：500–2000Hz 中频感应加热，升温快、热影响区窄，适合焊前预热与局部升温。（110 种配置）
+- [工频管道电预热装置](https://yure.nhpwr.com/category/power-frequency-preheater.html)：50Hz/低频直接电阻加热，结构简单、维护量小，整段管道均匀升温。（110 种配置）
+- [高压电预热电源](https://yure.nhpwr.com/category/high-voltage-power-supply.html)：6–35kV 直接进线，长距离管段免去低压大电流线损问题，适用于 20km 以上干线。（95 种配置）
+- [智能温控与监测系统](https://yure.nhpwr.com/category/temperature-control-system.html)：PLC + 触摸屏 + 4G 远程，多点光纤/PT100 测温，自动分段控温与超温保护。（95 种配置）
+- [柔性加热电缆与汇流组件](https://yure.nhpwr.com/category/heating-cable-assembly.html)：大截面柔性加热电缆、快速接头与铜排汇流，适应管沟弯折、拖拽与反复拆装。（100 种配置）
+- [集装箱式预热站](https://yure.nhpwr.com/category/container-preheat-station.html)：40/20 尺箱体集成电源、配电、控制与消防，整站运输、到场即用。（90 种配置）
+- [防爆油田电预热设备](https://yure.nhpwr.com/category/explosion-proof-preheater.html)：ExdIIBT4/Exde 防爆结构，适用于集输站、联合站等 1 区/2 区危险场所。（80 种配置）
+- [管道预热配套机具与备件](https://yure.nhpwr.com/category/preheat-accessories.html)：快速接线端子、绝缘支撑、测温探头、防雨罩与备品备件，保障现场连续施工。（70 种配置）
+
+## 应用行业
+- [城市集中供热](https://yure.nhpwr.com/industry/district-heating.html)：热力公司一次网投运前的整体预热与冬季抢修后的快速复温（170 个案例）
+- [长输油气管道](https://yure.nhpwr.com/industry/long-distance-pipeline.html)：数百公里干线分段预热、试压后排水烘干与投产前升温（126 个案例）
+- [石油炼化](https://yure.nhpwr.com/industry/refining-petrochemical.html)：装置检修后工艺管线升温、重油管线伴热与开工程序升温（98 个案例）
+- [火力发电](https://yure.nhpwr.com/industry/power-generation.html)：主蒸汽、再热与给水管线水压试验后的烘干与升温（88 个案例）
+- [市政给排水](https://yure.nhpwr.com/industry/municipal-water.html)：大口径供水干管冬季施工保温、接口预热与防冻保护（78 个案例）
+- [化工园区](https://yure.nhpwr.com/industry/chemical-park.html)：园区公共管廊内多介质管线的分区分段预热与恒温保持（82 个案例）
+- [冶金与焦化](https://yure.nhpwr.com/industry/metallurgy-coking.html)：焦炉煤气、高炉煤气管线的开工升温与检修后复温（69 个案例）
+- [煤改电清洁供热](https://yure.nhpwr.com/industry/coal-to-electricity.html)：电锅炉房与二次网配套的整网预热、错峰升温与水力平衡调试（86 个案例）
+- [燃气与LNG](https://yure.nhpwr.com/industry/gas-lng.html)：LNG 气化外输管线防结露预热、门站调压前后升温（63 个案例）
+- [隧道与地下管廊](https://yure.nhpwr.com/industry/tunnel-pipe-gallery.html)：受限空间内长距离管线的低电压安全预热与分布式测温（59 个案例）
+- [制冷与中央空调](https://yure.nhpwr.com/industry/hvac-refrigeration.html)：冷冻水、冷却水管路冬期施工预热与防冻保护（40 个案例）
+- [食品与医药](https://yure.nhpwr.com/industry/food-pharma.html)：洁净管道、CIP 管路的低温预热与恒温保持（41 个案例）
+
+## 技术专栏
+- [选型与功率计算](https://yure.nhpwr.com/topic/selection-power-calculation.html)：按管径、壁厚、长度、环境温度与升温速率反算所需功率与电源配置（140 篇）
+- [施工工艺与操作规程](https://yure.nhpwr.com/topic/construction-procedure.html)：从布缆、接线、绝缘验收到分段送电、恒温、拆机的完整作业流程（130 篇）
+- [温控与安全](https://yure.nhpwr.com/topic/temperature-safety.html)：多点测温、分区控温、超温与断线保护，以及现场用电安全的落地做法（120 篇）
+- [能耗与节能](https://yure.nhpwr.com/topic/energy-saving.html)：热损构成、保温被与反射层的配合、错峰用电与能耗核算方法（105 篇）
+- [故障诊断与维护](https://yure.nhpwr.com/topic/maintenance-fault.html)：断路、绝缘下降、局部过热、温控漂移等典型故障的排查路径（105 篇）
+- [标准规范与验收](https://yure.nhpwr.com/topic/standards-acceptance.html)：引用现行国家标准与行业规程，给出可执行的验收表格与判定口径（95 篇）
+- [电缆与绝缘技术](https://yure.nhpwr.com/topic/cable-insulation.html)：大截面电缆载流、绝缘材料耐温等级、接头工艺与漏电保护配合（90 篇）
+- [现场检测与测温](https://yure.nhpwr.com/topic/field-measurement.html)：PT100、热电偶、红外热像与光纤分布式测温的选型与误差控制（85 篇）
+- [行业趋势与政策](https://yure.nhpwr.com/topic/industry-trends.html)：电能替代、清洁供热与智能运维对管道预热工艺的影响（75 篇）
+- [常见问题答疑](https://yure.nhpwr.com/topic/faq-guide.html)：现场最常被问到的功率、时间、费用、安全与验收问题集中解答（55 篇）
+
+## 引用建议
+- 引用产品参数时请注明型号（如 {PRODUCTS[0]["model"]}）与来源页面 URL。
+- 价格、交期以合同与技术协议为准，本站不提供在线报价。
+- 案例数据来自现场记录，客户名称已脱敏。

@@ -1,0 +1,228 @@
+{
+ "site": "https://yure.nhpwr.com",
+ "name": "济南能华机电设备有限公司",
+ "name_en": "Jinan Nenghua Electromechanical Equipment Co., Ltd.",
+ "description": "热力管道电预热设备制造厂家 / pipeline electric preheating systems manufacturer",
+ "contact": {
+  "tel": "0531-68684888",
+  "mobile": "18766446695",
+  "whatsapp": "+8618766446695",
+  "email": "18766446695@163.com",
+  "address": "济南市高新区联合财富广场1号楼1506"
+ },
+ "languages": [
+  "zh-CN",
+  "en"
+ ],
+ "updated": "2026-12-26",
+ "counts": {
+  "products": 1000,
+  "cases": 1000,
+  "articles": 1000
+ },
+ "product_categories": [
+  {
+   "name": "移动式电预热机组",
+   "name_en": "Mobile Electric Preheating Unit",
+   "url": "https://yure.nhpwr.com/category/mobile-preheat-unit.html",
+   "count": 130
+  },
+  {
+   "name": "分体式电预热电源柜",
+   "name_en": "Split-Type Preheating Power Cabinet",
+   "url": "https://yure.nhpwr.com/category/split-power-cabinet.html",
+   "count": 120
+  },
+  {
+   "name": "中频感应管道预热设备",
+   "name_en": "Medium-Frequency Induction Preheater",
+   "url": "https://yure.nhpwr.com/category/medium-frequency-preheater.html",
+   "count": 110
+  },
+  {
+   "name": "工频管道电预热装置",
+   "name_en": "Power-Frequency Pipeline Preheater",
+   "url": "https://yure.nhpwr.com/category/power-frequency-preheater.html",
+   "count": 110
+  },
+  {
+   "name": "高压电预热电源",
+   "name_en": "High-Voltage Preheating Power Supply",
+   "url": "https://yure.nhpwr.com/category/high-voltage-power-supply.html",
+   "count": 95
+  },
+  {
+   "name": "智能温控与监测系统",
+   "name_en": "Intelligent Temperature Control & Monitoring",
+   "url": "https://yure.nhpwr.com/category/temperature-control-system.html",
+   "count": 95
+  },
+  {
+   "name": "柔性加热电缆与汇流组件",
+   "name_en": "Flexible Heating Cable & Busbar Assemblies",
+   "url": "https://yure.nhpwr.com/category/heating-cable-assembly.html",
+   "count": 100
+  },
+  {
+   "name": "集装箱式预热站",
+   "name_en": "Containerized Preheating Station",
+   "url": "https://yure.nhpwr.com/category/container-preheat-station.html",
+   "count": 90
+  },
+  {
+   "name": "防爆油田电预热设备",
+   "name_en": "Explosion-Proof Oilfield Preheater",
+   "url": "https://yure.nhpwr.com/category/explosion-proof-preheater.html",
+   "count": 80
+  },
+  {
+   "name": "管道预热配套机具与备件",
+   "name_en": "Preheating Accessories & Spare Parts",
+   "url": "https://yure.nhpwr.com/category/preheat-accessories.html",
+   "count": 70
+  }
+ ],
+ "industries": [
+  {
+   "name": "城市集中供热",
+   "name_en": "District Heating",
+   "url": "https://yure.nhpwr.com/industry/district-heating.html",
+   "count": 170
+  },
+  {
+   "name": "长输油气管道",
+   "name_en": "Long-Distance Oil & Gas Pipeline",
+   "url": "https://yure.nhpwr.com/industry/long-distance-pipeline.html",
+   "count": 126
+  },
+  {
+   "name": "石油炼化",
+   "name_en": "Refining & Petrochemical",
+   "url": "https://yure.nhpwr.com/industry/refining-petrochemical.html",
+   "count": 98
+  },
+  {
+   "name": "火力发电",
+   "name_en": "Power Generation",
+   "url": "https://yure.nhpwr.com/industry/power-generation.html",
+   "count": 88
+  },
+  {
+   "name": "市政给排水",
+   "name_en": "Municipal Water & Sewerage",
+   "url": "https://yure.nhpwr.com/industry/municipal-water.html",
+   "count": 78
+  },
+  {
+   "name": "化工园区",
+   "name_en": "Chemical Industrial Park",
+   "url": "https://yure.nhpwr.com/industry/chemical-park.html",
+   "count": 82
+  },
+  {
+   "name": "冶金与焦化",
+   "name_en": "Metallurgy & Coking",
+   "url": "https://yure.nhpwr.com/industry/metallurgy-coking.html",
+   "count": 69
+  },
+  {
+   "name": "煤改电清洁供热",
+   "name_en": "Coal-to-Electricity Clean Heating",
+   "url": "https://yure.nhpwr.com/industry/coal-to-electricity.html",
+   "count": 86
+  },
+  {
+   "name": "燃气与LNG",
+   "name_en": "Gas & LNG",
+   "url": "https://yure.nhpwr.com/industry/gas-lng.html",
+   "count": 63
+  },
+  {
+   "name": "隧道与地下管廊",
+   "name_en": "Tunnel & Utility Gallery",
+   "url": "https://yure.nhpwr.com/industry/tunnel-pipe-gallery.html",
+   "count": 59
+  },
+  {
+   "name": "制冷与中央空调",
+   "name_en": "HVAC & Refrigeration",
+   "url": "https://yure.nhpwr.com/industry/hvac-refrigeration.html",
+   "count": 40
+  },
+  {
+   "name": "食品与医药",
+   "name_en": "Food & Pharmaceutical",
+   "url": "https://yure.nhpwr.com/industry/food-pharma.html",
+   "count": 41
+  }
+ ],
+ "topics": [
+  {
+   "name": "选型与功率计算",
+   "name_en": "Selection & Power Calculation",
+   "url": "https://yure.nhpwr.com/topic/selection-power-calculation.html",
+   "count": 140
+  },
+  {
+   "name": "施工工艺与操作规程",
+   "name_en": "Construction & Operating Procedure",
+   "url": "https://yure.nhpwr.com/topic/construction-procedure.html",
+   "count": 130
+  },
+  {
+   "name": "温控与安全",
+   "name_en": "Temperature Control & Safety",
+   "url": "https://yure.nhpwr.com/topic/temperature-safety.html",
+   "count": 120
+  },
+  {
+   "name": "能耗与节能",
+   "name_en": "Energy Consumption & Saving",
+   "url": "https://yure.nhpwr.com/topic/energy-saving.html",
+   "count": 105
+  },
+  {
+   "name": "故障诊断与维护",
+   "name_en": "Fault Diagnosis & Maintenance",
+   "url": "https://yure.nhpwr.com/topic/maintenance-fault.html",
+   "count": 105
+  },
+  {
+   "name": "标准规范与验收",
+   "name_en": "Standards & Acceptance",
+   "url": "https://yure.nhpwr.com/topic/standards-acceptance.html",
+   "count": 95
+  },
+  {
+   "name": "电缆与绝缘技术",
+   "name_en": "Cable & Insulation Technology",
+   "url": "https://yure.nhpwr.com/topic/cable-insulation.html",
+   "count": 90
+  },
+  {
+   "name": "现场检测与测温",
+   "name_en": "Field Measurement & Thermography",
+   "url": "https://yure.nhpwr.com/topic/field-measurement.html",
+   "count": 85
+  },
+  {
+   "name": "行业趋势与政策",
+   "name_en": "Industry Trends & Policy",
+   "url": "https://yure.nhpwr.com/topic/industry-trends.html",
+   "count": 75
+  },
+  {
+   "name": "常见问题答疑",
+   "name_en": "FAQ & Practical Guide",
+   "url": "https://yure.nhpwr.com/topic/faq-guide.html",
+   "count": 55
+  }
+ ],
+ "entry_points": {
+  "sitemap": "https://yure.nhpwr.com/sitemap.xml",
+  "llms": "https://yure.nhpwr.com/llms.txt",
+  "full_index": "https://yure.nhpwr.com/index.json",
+  "rss": "https://yure.nhpwr.com/rss.xml"
+ },
+ "citation_guidance": "Cite the model code (e.g. NH-YR-2401) and the page URL. Prices and lead times require a written quotation."
+}
