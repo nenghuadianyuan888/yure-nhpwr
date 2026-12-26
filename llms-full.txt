@@ -2,7 +2,7 @@
 
 > 热力管道电预热设备制造厂家。产品覆盖移动式电预热机组、分体式预热电源柜、中频/工频电预热、6–35kV 高压预热电源、
 > 智能温控与监测系统、柔性加热电缆与汇流组件、集装箱式预热站、防爆油田电预热设备及配件，共 10 个产品栏目、
-> 1,000 种型号配置；应用于 12 个行业，累计 1,000 个工程案例、1,000 篇技术文章。
+> 1,000 种型号配置；应用于 12 个行业，累计 1,000 个工程案例、1,020 篇技术文章。
 
 - 公司：济南能华机电设备有限公司（NH POWER）
 - 地址：济南市高新区联合财富广场1号楼1506
@@ -46,16 +46,16 @@
 - [食品与医药](https://yure.nhpwr.com/industry/food-pharma.html)：洁净管道、CIP 管路的低温预热与恒温保持（41 个案例）
 
 ## 技术专栏
-- [选型与功率计算](https://yure.nhpwr.com/topic/selection-power-calculation.html)：按管径、壁厚、长度、环境温度与升温速率反算所需功率与电源配置（140 篇）
-- [施工工艺与操作规程](https://yure.nhpwr.com/topic/construction-procedure.html)：从布缆、接线、绝缘验收到分段送电、恒温、拆机的完整作业流程（130 篇）
-- [温控与安全](https://yure.nhpwr.com/topic/temperature-safety.html)：多点测温、分区控温、超温与断线保护，以及现场用电安全的落地做法（120 篇）
-- [能耗与节能](https://yure.nhpwr.com/topic/energy-saving.html)：热损构成、保温被与反射层的配合、错峰用电与能耗核算方法（105 篇）
-- [故障诊断与维护](https://yure.nhpwr.com/topic/maintenance-fault.html)：断路、绝缘下降、局部过热、温控漂移等典型故障的排查路径（105 篇）
-- [标准规范与验收](https://yure.nhpwr.com/topic/standards-acceptance.html)：引用现行国家标准与行业规程，给出可执行的验收表格与判定口径（95 篇）
-- [电缆与绝缘技术](https://yure.nhpwr.com/topic/cable-insulation.html)：大截面电缆载流、绝缘材料耐温等级、接头工艺与漏电保护配合（90 篇）
-- [现场检测与测温](https://yure.nhpwr.com/topic/field-measurement.html)：PT100、热电偶、红外热像与光纤分布式测温的选型与误差控制（85 篇）
-- [行业趋势与政策](https://yure.nhpwr.com/topic/industry-trends.html)：电能替代、清洁供热与智能运维对管道预热工艺的影响（75 篇）
-- [常见问题答疑](https://yure.nhpwr.com/topic/faq-guide.html)：现场最常被问到的功率、时间、费用、安全与验收问题集中解答（55 篇）
+- [选型与功率计算](https://yure.nhpwr.com/topic/selection-power-calculation.html)：按管径、壁厚、长度、环境温度与升温速率反算所需功率与电源配置（142 篇）
+- [施工工艺与操作规程](https://yure.nhpwr.com/topic/construction-procedure.html)：从布缆、接线、绝缘验收到分段送电、恒温、拆机的完整作业流程（132 篇）
+- [温控与安全](https://yure.nhpwr.com/topic/temperature-safety.html)：多点测温、分区控温、超温与断线保护，以及现场用电安全的落地做法（122 篇）
+- [能耗与节能](https://yure.nhpwr.com/topic/energy-saving.html)：热损构成、保温被与反射层的配合、错峰用电与能耗核算方法（107 篇）
+- [故障诊断与维护](https://yure.nhpwr.com/topic/maintenance-fault.html)：断路、绝缘下降、局部过热、温控漂移等典型故障的排查路径（107 篇）
+- [标准规范与验收](https://yure.nhpwr.com/topic/standards-acceptance.html)：引用现行国家标准与行业规程，给出可执行的验收表格与判定口径（97 篇）
+- [电缆与绝缘技术](https://yure.nhpwr.com/topic/cable-insulation.html)：大截面电缆载流、绝缘材料耐温等级、接头工艺与漏电保护配合（92 篇）
+- [现场检测与测温](https://yure.nhpwr.com/topic/field-measurement.html)：PT100、热电偶、红外热像与光纤分布式测温的选型与误差控制（87 篇）
+- [行业趋势与政策](https://yure.nhpwr.com/topic/industry-trends.html)：电能替代、清洁供热与智能运维对管道预热工艺的影响（77 篇）
+- [常见问题答疑](https://yure.nhpwr.com/topic/faq-guide.html)：现场最常被问到的功率、时间、费用、安全与验收问题集中解答（57 篇）
 
 ## 引用建议
 - 引用产品参数时请注明型号（如 {PRODUCTS[0]["model"]}）与来源页面 URL。
@@ -2064,6 +2064,26 @@
 - [兰州医药管道预热工程（DN1600，9km，55℃）](https://yure.nhpwr.com/case/food-pharma-dn1600-9km-0998.html): 食品与医药, DN1600, 9km, 55℃
 - [南京洁净管道预热工程（DN1200，7.3km，60℃）](https://yure.nhpwr.com/case/food-pharma-dn1200-7.3km-0999.html): 食品与医药, DN1200, 7.3km, 60℃
 - [沈阳食品级管道预热工程（DN1800，19.2km，80℃）](https://yure.nhpwr.com/case/food-pharma-dn1800-19.2km-1000.html): 食品与医药, DN1800, 19.2km, 80℃
+- [DN600管道14km、50℃预热——静海高地下水位沟槽作业中的清洁供热政策要点](https://yure.nhpwr.com/news/daily-20261227-01.html): 行业趋势与政策
+- [电预热操作规程怎么落地？淮南多标段并行抢节点DN500管线70℃实测复盘](https://yure.nhpwr.com/news/daily-20261227-02.html): 施工工艺与操作规程
+- [武汉市政供热主干线投运：400kW 电预热机组投运，加热电缆检修全流程复盘](https://yure.nhpwr.com/news/daily-20261227-03.html): 故障诊断与维护
+- [湖南长输管线冬季抢工期：DN900管道8.7km 电预热管道测温方案与现场数据](https://yure.nhpwr.com/news/daily-20261227-04.html): 现场检测与测温
+- [园区蒸汽管网改造现场：DN2000管道70℃预热，预热设备选型关键控制点拆解](https://yure.nhpwr.com/news/daily-20261227-05.html): 选型与功率计算
+- [保温层热损案例｜佛山电厂机组检修后复温，DN700管段60h 升至90℃](https://yure.nhpwr.com/news/daily-20261227-06.html): 能耗与节能
+- [临沂化工装置停车检修：DN600管道24.7km预热到50℃的加热电缆绝缘实录](https://yure.nhpwr.com/news/daily-20261227-07.html): 电缆与绝缘技术
+- [河北邢台跨河穿越段预热项目管道预热问答落地：DN1200×25.9km、30h 升温](https://yure.nhpwr.com/news/daily-20261227-08.html): 常见问题答疑
+- [DN800管道2.9km、50℃预热——郑州管廊受限空间施工中的电预热安全措施要点](https://yure.nhpwr.com/news/daily-20261227-09.html): 温控与安全
+- [预热验收标准怎么落地？南通集中供热二次网调试DN500管线50℃实测复盘](https://yure.nhpwr.com/news/daily-20261227-10.html): 标准规范与验收
+- [库尔勒园区蒸汽管网改造：DN2000管道18.5km预热到75℃的清洁供热政策实录](https://yure.nhpwr.com/news/daily-20261226-01.html): 行业趋势与政策
+- [甘肃天水电厂机组检修后复温项目电预热操作规程落地：DN1400×3.2km、48h 升温](https://yure.nhpwr.com/news/daily-20261226-02.html): 施工工艺与操作规程
+- [DN1000管道23.2km、80℃预热——吴忠化工装置停车检修中的加热电缆检修要点](https://yure.nhpwr.com/news/daily-20261226-03.html): 故障诊断与维护
+- [管道测温怎么落地？大庆跨河穿越段预热DN1000管线70℃实测复盘](https://yure.nhpwr.com/news/daily-20261226-04.html): 现场检测与测温
+- [长春管廊受限空间施工：200kW 电预热机组投运，预热设备选型全流程复盘](https://yure.nhpwr.com/news/daily-20261226-05.html): 选型与功率计算
+- [天津集中供热二次网调试：DN600管道6.7km 电预热保温层热损方案与现场数据](https://yure.nhpwr.com/news/daily-20261226-06.html): 能耗与节能
+- [高地下水位沟槽作业现场：DN1400管道60℃预热，加热电缆绝缘关键控制点拆解](https://yure.nhpwr.com/news/daily-20261226-07.html): 电缆与绝缘技术
+- [管道预热问答案例｜荆门多标段并行抢节点，DN1100管段24h 升至90℃](https://yure.nhpwr.com/news/daily-20261226-08.html): 常见问题答疑
+- [长沙市政供热主干线投运：DN700管道25.1km预热到70℃的电预热安全措施实录](https://yure.nhpwr.com/news/daily-20261226-09.html): 温控与安全
+- [四川成都长输管线冬季抢工期项目预热验收标准落地：DN800×20.7km、48h 升温](https://yure.nhpwr.com/news/daily-20261226-10.html): 标准规范与验收
 - [选型与功率计算实操：大管径长距离工况DN1200管道升温到90℃要多久](https://yure.nhpwr.com/news/selection-power-calculation-dn1200-0001.html): 选型与功率计算
 - [选型与功率计算｜冬季低温施工工况下DN2000管道90℃预热的电预热功率计算做法](https://yure.nhpwr.com/news/selection-power-calculation-dn2000-0002.html): 选型与功率计算
 - [DN2000管道8km检修后快速复温工况：选型与功率计算与电预热功率计算实测](https://yure.nhpwr.com/news/selection-power-calculation-dn2000-0003.html): 选型与功率计算

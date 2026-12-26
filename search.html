@@ -7,10 +7,10 @@
 <div id="out" style="margin-top:20px"></div></div>
 <script>
 fetch('/index.json').then(r=>r.json()).then(d=>{
-const all=[...d.products,...d.cases,...d.articles];
-const q=document.getElementById('q'),out=document.getElementById('out');
-const run=()=>{const k=(q.value||'').trim().toLowerCase();if(!k){out.innerHTML='';return}
-const hit=all.filter(x=>(x.title||'').toLowerCase().includes(k)).slice(0,40);
-out.innerHTML=hit.map(x=>`<p><a href="${x.url}" style="color:#ff5a1f">${x.title}</a></p>`).join('')||'<p class="note">没有匹配结果</p>'};
-q.addEventListener('input',run);run();});
+ const all=[...d.products,...d.cases,...d.articles];
+ const q=document.getElementById('q'),out=document.getElementById('out');
+ const run=()=>{const k=(q.value||'').trim().toLowerCase();if(!k){out.innerHTML='';return}
+  const hit=all.filter(x=>(x.title||'').toLowerCase().includes(k)).slice(0,40);
+  out.innerHTML=hit.map(x=>`<p><a href="${x.url}" style="color:#ff5a1f">${x.title}</a></p>`).join('')||'<p class="note">没有匹配结果</p>'};
+ q.addEventListener('input',run);run();});
 </script></body></html>

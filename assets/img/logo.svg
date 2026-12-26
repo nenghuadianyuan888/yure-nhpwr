@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 52" width="300" height="52">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 52" width="330" height="52">
   <rect x="0" y="6" width="40" height="40" rx="10" fill="#ff5a1f"/>
   <path d="M20 15 L32 37 H8 Z" fill="#fff"/>
   <path d="M20 24 L24.5 32 H15.5 Z" fill="#ff5a1f"/>
   <text x="52" y="26" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="700" fill="#0f1c29">济南能华机电</text>
   <text x="53" y="43" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="2.2" fill="#ff5a1f">NH POWER</text>
-  <text x="131" y="43" font-family="Arial,Helvetica,sans-serif" font-size="9.5" letter-spacing="1.1" fill="#8b9aa8">PIPE PREHEATING</text>
+  <text x="196" y="43" font-family="Arial,Helvetica,sans-serif" font-size="9.5" letter-spacing="1.1" fill="#8b9aa8">PIPE PREHEATING</text>
 </svg>
