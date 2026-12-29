@@ -2,7 +2,7 @@
 
 > 热力管道电预热设备制造厂家。产品覆盖移动式电预热机组、分体式预热电源柜、中频/工频电预热、6–35kV 高压预热电源、
 > 智能温控与监测系统、柔性加热电缆与汇流组件、集装箱式预热站、防爆油田电预热设备及配件，共 10 个产品栏目、
-> 1,000 种型号配置；应用于 12 个行业，累计 1,000 个工程案例、1,030 篇技术文章。
+> 1,000 种型号配置；应用于 12 个行业，累计 1,000 个工程案例、1,040 篇技术文章。
 
 - 公司：济南能华机电设备有限公司（NH POWER）
 - 地址：济南市高新区联合财富广场1号楼1506
@@ -46,16 +46,16 @@
 - [食品与医药](https://yure.nhpwr.com/industry/food-pharma.html)：洁净管道、CIP 管路的低温预热与恒温保持（41 个案例）
 
 ## 技术专栏
-- [选型与功率计算](https://yure.nhpwr.com/topic/selection-power-calculation.html)：按管径、壁厚、长度、环境温度与升温速率反算所需功率与电源配置（143 篇）
-- [施工工艺与操作规程](https://yure.nhpwr.com/topic/construction-procedure.html)：从布缆、接线、绝缘验收到分段送电、恒温、拆机的完整作业流程（133 篇）
-- [温控与安全](https://yure.nhpwr.com/topic/temperature-safety.html)：多点测温、分区控温、超温与断线保护，以及现场用电安全的落地做法（123 篇）
-- [能耗与节能](https://yure.nhpwr.com/topic/energy-saving.html)：热损构成、保温被与反射层的配合、错峰用电与能耗核算方法（108 篇）
-- [故障诊断与维护](https://yure.nhpwr.com/topic/maintenance-fault.html)：断路、绝缘下降、局部过热、温控漂移等典型故障的排查路径（108 篇）
-- [标准规范与验收](https://yure.nhpwr.com/topic/standards-acceptance.html)：引用现行国家标准与行业规程，给出可执行的验收表格与判定口径（98 篇）
-- [电缆与绝缘技术](https://yure.nhpwr.com/topic/cable-insulation.html)：大截面电缆载流、绝缘材料耐温等级、接头工艺与漏电保护配合（93 篇）
-- [现场检测与测温](https://yure.nhpwr.com/topic/field-measurement.html)：PT100、热电偶、红外热像与光纤分布式测温的选型与误差控制（88 篇）
-- [行业趋势与政策](https://yure.nhpwr.com/topic/industry-trends.html)：电能替代、清洁供热与智能运维对管道预热工艺的影响（78 篇）
-- [常见问题答疑](https://yure.nhpwr.com/topic/faq-guide.html)：现场最常被问到的功率、时间、费用、安全与验收问题集中解答（58 篇）
+- [选型与功率计算](https://yure.nhpwr.com/topic/selection-power-calculation.html)：按管径、壁厚、长度、环境温度与升温速率反算所需功率与电源配置（144 篇）
+- [施工工艺与操作规程](https://yure.nhpwr.com/topic/construction-procedure.html)：从布缆、接线、绝缘验收到分段送电、恒温、拆机的完整作业流程（134 篇）
+- [温控与安全](https://yure.nhpwr.com/topic/temperature-safety.html)：多点测温、分区控温、超温与断线保护，以及现场用电安全的落地做法（124 篇）
+- [能耗与节能](https://yure.nhpwr.com/topic/energy-saving.html)：热损构成、保温被与反射层的配合、错峰用电与能耗核算方法（109 篇）
+- [故障诊断与维护](https://yure.nhpwr.com/topic/maintenance-fault.html)：断路、绝缘下降、局部过热、温控漂移等典型故障的排查路径（109 篇）
+- [标准规范与验收](https://yure.nhpwr.com/topic/standards-acceptance.html)：引用现行国家标准与行业规程，给出可执行的验收表格与判定口径（99 篇）
+- [电缆与绝缘技术](https://yure.nhpwr.com/topic/cable-insulation.html)：大截面电缆载流、绝缘材料耐温等级、接头工艺与漏电保护配合（94 篇）
+- [现场检测与测温](https://yure.nhpwr.com/topic/field-measurement.html)：PT100、热电偶、红外热像与光纤分布式测温的选型与误差控制（89 篇）
+- [行业趋势与政策](https://yure.nhpwr.com/topic/industry-trends.html)：电能替代、清洁供热与智能运维对管道预热工艺的影响（79 篇）
+- [常见问题答疑](https://yure.nhpwr.com/topic/faq-guide.html)：现场最常被问到的功率、时间、费用、安全与验收问题集中解答（59 篇）
 
 ## 引用建议
 - 引用产品参数时请注明型号（如 {PRODUCTS[0]["model"]}）与来源页面 URL。
