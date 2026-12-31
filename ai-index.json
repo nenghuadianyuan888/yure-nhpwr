@@ -14,11 +14,11 @@
   "zh-CN",
   "en"
  ],
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "counts": {
   "products": 1000,
   "cases": 1000,
-  "articles": 1050
+  "articles": 1060
  },
  "product_categories": [
   {
@@ -161,61 +161,61 @@
    "name": "选型与功率计算",
    "name_en": "Selection & Power Calculation",
    "url": "https://yure.nhpwr.com/topic/selection-power-calculation.html",
-   "count": 145
+   "count": 146
   },
   {
    "name": "施工工艺与操作规程",
    "name_en": "Construction & Operating Procedure",
    "url": "https://yure.nhpwr.com/topic/construction-procedure.html",
-   "count": 135
+   "count": 136
   },
   {
    "name": "温控与安全",
    "name_en": "Temperature Control & Safety",
    "url": "https://yure.nhpwr.com/topic/temperature-safety.html",
-   "count": 125
+   "count": 126
   },
   {
    "name": "能耗与节能",
    "name_en": "Energy Consumption & Saving",
    "url": "https://yure.nhpwr.com/topic/energy-saving.html",
-   "count": 110
+   "count": 111
   },
   {
    "name": "故障诊断与维护",
    "name_en": "Fault Diagnosis & Maintenance",
    "url": "https://yure.nhpwr.com/topic/maintenance-fault.html",
-   "count": 110
+   "count": 111
   },
   {
    "name": "标准规范与验收",
    "name_en": "Standards & Acceptance",
    "url": "https://yure.nhpwr.com/topic/standards-acceptance.html",
-   "count": 100
+   "count": 101
   },
   {
    "name": "电缆与绝缘技术",
    "name_en": "Cable & Insulation Technology",
    "url": "https://yure.nhpwr.com/topic/cable-insulation.html",
-   "count": 95
+   "count": 96
   },
   {
    "name": "现场检测与测温",
    "name_en": "Field Measurement & Thermography",
    "url": "https://yure.nhpwr.com/topic/field-measurement.html",
-   "count": 90
+   "count": 91
   },
   {
    "name": "行业趋势与政策",
    "name_en": "Industry Trends & Policy",
    "url": "https://yure.nhpwr.com/topic/industry-trends.html",
-   "count": 80
+   "count": 81
   },
   {
    "name": "常见问题答疑",
    "name_en": "FAQ & Practical Guide",
    "url": "https://yure.nhpwr.com/topic/faq-guide.html",
-   "count": 60
+   "count": 61
   }
  ],
  "entry_points": {
